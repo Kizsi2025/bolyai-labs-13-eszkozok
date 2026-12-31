@@ -1,0 +1,11 @@
+azonosito,datum,kategoria,surgosseg,targy
+BL-0871,2026-11-02,szamlazas,alacsony,Kétszer szerepel ugyanaz a tétel a számlán
+BL-0872,2026-11-02,lassu_valasz,kozepes,A nagyobb modell 5 másodperc felett válaszol
+BL-0873,2026-11-03,hibas_valasz,kozepes,JSON módban hiányzik egy kulcs
+BL-0874,2026-11-04,egyeb,alacsony,Hol lehet csapatfiókot létrehozni?
+BL-0875,2026-11-05,lassu_valasz,magas,Leállt az éles rendszerünk a 429-es hibák miatt
+BL-0876,2026-11-06,szamlazas,kozepes,Nem érkezett meg a novemberi számla
+BL-0877,2026-11-09,hibas_valasz,alacsony,Angolul válaszol magyar kérdésre
+BL-0878,2026-11-10,lassu_valasz,kozepes,Csúcsidőben lassú a kisebb modell is
+BL-0879,2026-11-10,egyeb,alacsony,Lehet-e diákfiókot igényelni tanév közben?
+BL-0880,2026-11-11,szamlazas,magas,Felfüggesztették a fiókot, pedig fizettünk
